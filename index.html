@@ -48,6 +48,7 @@
     client.on("connect", () => {
       statusEl.textContent = "Connecté ✓";
     });
+
     client.on("error", () => {
       statusEl.textContent = "Erreur de connexion";
     });
@@ -61,10 +62,8 @@
       statusEl.textContent = "Envoyé ✓ : " + label;
     }
 
-    document.getElementById("btn1").onclick = () =>
-      envoyer("MSG1", "Salut ma lionne...");
-    document.getElementById("btn2").onclick = () =>
-      envoyer("MSG2", "Tu me manques...");
+    document.getElementById("btn1").onclick = () => envoyer("MSG1", "Salut ma lionne...");
+    document.getElementById("btn2").onclick = () => envoyer("MSG2", "Tu me manques...");
   </script>
 </body>
 </html>
